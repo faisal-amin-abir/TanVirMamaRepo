@@ -1,0 +1,6 @@
+@tanvirMama_HostAddress = http://localhost:5118
+
+GET {{tanvirMama_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
